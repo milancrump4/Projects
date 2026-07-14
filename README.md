@@ -1,2 +1,2 @@
 # Projects
-- Math Calculator
+- My projects from Python AI Coding class
